@@ -166,6 +166,23 @@ flowchart TD
       <img src="https://img.shields.io/badge/-Issue%20tracking-1b2a41?style=flat-square" alt="Issue tracking" /> <img src="https://img.shields.io/badge/-Sprint%20charts-1b2a41?style=flat-square" alt="Sprint charts" />
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/Talha-Fakhar/mini-redis">Mini Redis</a></h4>
+      A Redis-compatible server in Java with crash-safe storage, transactions and full-text search. Replies matched real Redis in tests of 500,000 random commands.<br/><br/>
+      <img src="https://img.shields.io/badge/-Java-1b2a41?style=flat-square&logo=openjdk&logoColor=f2a541" alt="Java" /> <img src="https://img.shields.io/badge/-Redis-1b2a41?style=flat-square&logo=redis&logoColor=f2a541" alt="Redis" />
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/Talha-Fakhar/bowling-green-polis-consensus">Bowling Green Civic Consensus Analysis</a></h4>
+      An analysis of 225,524 votes by 2,031 residents, with PCA and k-means, published as an <a href="https://talha-fakhar.github.io/bowling-green-polis-consensus/">interactive dashboard</a>.<br/><br/>
+      <img src="https://img.shields.io/badge/-Python-1b2a41?style=flat-square&logo=python&logoColor=f2a541" alt="Python" /> <img src="https://img.shields.io/badge/-Pandas-1b2a41?style=flat-square&logo=pandas&logoColor=f2a541" alt="Pandas" /> <img src="https://img.shields.io/badge/-Scikit--learn-1b2a41?style=flat-square&logo=scikitlearn&logoColor=f2a541" alt="Scikit-learn" /> <img src="https://img.shields.io/badge/-Plotly-1b2a41?style=flat-square&logo=plotly&logoColor=f2a541" alt="Plotly" />
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/Talha-Fakhar/SeoulBikeData">Seoul Bike Demand Forecasting</a></h4>
+      A time-series pipeline on 8,760 hourly records. The model reached a test R² of 0.94 and cut the error (RMSE) by 76% against a baseline.<br/><br/>
+      <img src="https://img.shields.io/badge/-Python-1b2a41?style=flat-square&logo=python&logoColor=f2a541" alt="Python" /> <img src="https://img.shields.io/badge/-XGBoost-1b2a41?style=flat-square" alt="XGBoost" />
+    </td>
+  </tr>
 </table>
 
 ## `05` Tech stack
