@@ -151,18 +151,6 @@ flowchart TD
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h4>Audit Logger</h4>
-      A decoupled middleware package, published on npm, that captures structural data mutations and financial state history in MERN apps. Built for plug-and-play use across backend architectures.<br/><br/>
-      <img src="https://img.shields.io/badge/-Node.js-1b2a41?style=flat-square&logo=nodedotjs&logoColor=f2a541" alt="Node.js" /> <img src="https://img.shields.io/badge/-Express-1b2a41?style=flat-square&logo=express&logoColor=f2a541" alt="Express" /> <img src="https://img.shields.io/badge/-npm-1b2a41?style=flat-square&logo=npm&logoColor=f2a541" alt="npm" />
-    </td>
-    <td width="33%" valign="top">
-      <h4>Bug Tracking System</h4>
-      A project management and issue-tracking web app with real-time ticket state transitions, team-wide assignment metrics and sprint progress visualizations.<br/><br/>
-      <img src="https://img.shields.io/badge/-Issue%20tracking-1b2a41?style=flat-square" alt="Issue tracking" /> <img src="https://img.shields.io/badge/-Sprint%20charts-1b2a41?style=flat-square" alt="Sprint charts" />
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
       <h4><a href="https://github.com/Talha-Fakhar/mini-redis">Mini Redis</a></h4>
       A Redis-compatible server in Java with crash-safe storage, transactions and full-text search. Replies matched real Redis in tests of 500,000 random commands.<br/><br/>
       <img src="https://img.shields.io/badge/-Java-1b2a41?style=flat-square&logo=openjdk&logoColor=f2a541" alt="Java" /> <img src="https://img.shields.io/badge/-Redis-1b2a41?style=flat-square&logo=redis&logoColor=f2a541" alt="Redis" />
