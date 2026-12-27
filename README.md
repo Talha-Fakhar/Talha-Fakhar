@@ -156,11 +156,6 @@ flowchart TD
       <img src="https://img.shields.io/badge/-Node.js-1b2a41?style=flat-square&logo=nodedotjs&logoColor=f2a541" alt="Node.js" /> <img src="https://img.shields.io/badge/-Express-1b2a41?style=flat-square&logo=express&logoColor=f2a541" alt="Express" /> <img src="https://img.shields.io/badge/-npm-1b2a41?style=flat-square&logo=npm&logoColor=f2a541" alt="npm" />
     </td>
     <td width="33%" valign="top">
-      <h4>Distributed Payment Ledger and Escrow Microservice</h4>
-      A standalone, multi-tenant, escrow-style financial microservice with secure webhook handling for multi-party payouts, automated ledger reconciliation and strict data isolation to protect transaction integrity.<br/><br/>
-      <img src="https://img.shields.io/badge/-Microservice-1b2a41?style=flat-square" alt="Microservice" /> <img src="https://img.shields.io/badge/-Webhooks-1b2a41?style=flat-square" alt="Webhooks" /> <img src="https://img.shields.io/badge/-Ledger-1b2a41?style=flat-square" alt="Ledger" />
-    </td>
-    <td width="33%" valign="top">
       <h4>Bug Tracking System</h4>
       A project management and issue-tracking web app with real-time ticket state transitions, team-wide assignment metrics and sprint progress visualizations.<br/><br/>
       <img src="https://img.shields.io/badge/-Issue%20tracking-1b2a41?style=flat-square" alt="Issue tracking" /> <img src="https://img.shields.io/badge/-Sprint%20charts-1b2a41?style=flat-square" alt="Sprint charts" />
