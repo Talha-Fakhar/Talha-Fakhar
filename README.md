@@ -110,7 +110,7 @@ flowchart TD
 </details>
 
 ### Associate Software Engineer · Visnext Software Solutions
-<sub>Jul 2024 – Oct 2025</sub>
+<sub>Jul 2024 – Sep 2025</sub>
 
 <table>
   <tr>
