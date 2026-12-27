@@ -25,13 +25,13 @@
 
 ## `01` About
 
-Full-stack software engineer with **3+ years** of experience building scalable, high-performance web applications with **Ruby on Rails** and the **MERN stack** (Node.js, Express, React). I'm strongest where the data model matters: relational design on **PostgreSQL and MySQL**, RESTful APIs, **financial and ledger systems**, authentication with **Auth0**, and deployments on **Google Cloud Platform**.
+Full-stack software engineer with **2+ years** of experience building scalable, high-performance web applications with **Ruby on Rails** and the **MERN stack** (Node.js, Express, React). I'm strongest where the data model matters: relational design on **PostgreSQL and MySQL**, RESTful APIs, **financial and ledger systems**, authentication with **Auth0**, and deployments on **Google Cloud Platform**.
 
 I'm currently doing my M1 Master's in **Innovative Information Systems** at **Université Toulouse Capitole**, and I'm looking for a software engineering internship.
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><h2>3+</h2>years building<br/>production web apps</td>
+    <td align="center" width="25%"><h2>2+</h2>years building<br/>production web apps</td>
     <td align="center" width="25%"><h2>8+</h2>client web apps<br/>delivered at Stackworx</td>
     <td align="center" width="25%"><h2>5x</h2>Dean's List<br/>at FAST NUCES</td>
     <td align="center" width="25%"><h2>3.42</h2>GPA<br/>on a 4.00 scale</td>
