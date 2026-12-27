@@ -128,8 +128,8 @@ flowchart TD
   <tr>
     <td width="50%" valign="top">
       <h4>Auth0 Identity Pipeline</h4>
-      Architected a secure authentication and authorization pipeline by integrating Auth0 into the Rails backend.<br/><br/>
-      <img src="https://img.shields.io/badge/-Rails-1b2a41?style=flat-square&logo=rubyonrails&logoColor=f2a541" alt="Rails" /> <img src="https://img.shields.io/badge/-Auth0-1b2a41?style=flat-square&logo=auth0&logoColor=f2a541" alt="Auth0" />
+      Integrated Auth0 as the third-party authentication service for the new Node.js and React website.<br/><br/>
+      <img src="https://img.shields.io/badge/-Node.js-1b2a41?style=flat-square&logo=nodedotjs&logoColor=f2a541" alt="Node.js" /> <img src="https://img.shields.io/badge/-React-1b2a41?style=flat-square&logo=react&logoColor=f2a541" alt="React" /> <img src="https://img.shields.io/badge/-Auth0-1b2a41?style=flat-square&logo=auth0&logoColor=f2a541" alt="Auth0" />
     </td>
     <td width="50%" valign="top">
       <h4>Cloud Infrastructure and DevOps</h4>
